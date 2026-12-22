@@ -1,7 +1,0 @@
-file,regime,AoA_geom_deg,Cl_exp,alpha_i_LLT_deg,alpha_eff_LLT_deg,alpha_eff_XFOIL_match_deg,CD_induced_LLT
-group_9_test_0.dat,Low Re (~2.16e5),0.0,0.0006,0.0,-0.0,0.01,0.0
-group_9_test_1.dat,Low Re (~2.16e5),10.0,0.7858,3.1,6.9,7.42,0.0425
-group_9_test_2.dat,Low Re (~2.16e5),20.0,0.4465,1.76,18.24,4.2,0.01372
-group_9_test_3.dat,High Re (~6.77e5),0.0,0.0053,0.02,-0.02,0.05,0.0
-group_9_test_4.dat,High Re (~6.77e5),10.0,0.7155,2.82,7.18,6.81,0.03524
-group_9_test_5.dat,High Re (~6.77e5),20.0,0.9837,3.88,16.12,8.86,0.06661

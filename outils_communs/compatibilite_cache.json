@@ -1,0 +1,74 @@
+{
+  "xfoil": {
+    "avant": {
+      "lancer_xfoil.py": "8434e121c54aa5eecd943873e96f9be1cf3ce3b2b2fbacb6b8ec51e93dddccb5",
+      "polaires.py": "9c3ef1430b10b9ec53f3cdbcfd2a0fafba378dbc68cbaa89aa62d9c4a91a70c2",
+      "cache.py": "60c0092c29c741e1200600abd1e2c5303a668a1a2e75879acc930ead10dc21d8"
+    },
+    "apres": {
+      "etape_02_approche_theorique_numerique/c_xfoil.py": "dff2cf1f2f98c2f5f7df58bca40b82a99a50507abb41688e92053eb1c5efb9cb",
+      "outils_communs/cache.py": "f17044c2c0f68bed8eef9ea917709c185f1be2f1e0877cac35678174edb43663",
+      "outils_communs/parametres.py": "63b6aa129c1946c7b4aca02494ee1b612a432d09e13e696b60a807ebff424206"
+    },
+    "apres_crlf": {
+      "etape_02_approche_theorique_numerique/c_xfoil.py": "d04498a781bb7941121e15b4dfb292f99e1d7c50b9f5ebb54738d47db5fa2914",
+      "outils_communs/cache.py": "22eb9c6c5da4ebb25cd64068bfd63192f52ad2b211ea3ba007826e0a5a323307",
+      "outils_communs/parametres.py": "1b69980dc0d42e5f5a1af2422b18357b96ec62ac959f43e242920669030a10fa"
+    },
+    "avant_crlf": {
+      "lancer_xfoil.py": "2957bd907d206d2b20b27671692b27583015056b77f66f60f176969d9bf0bc3b",
+      "polaires.py": "7fbdb381bd718970810cfe9e544443e1fe3ff1a49ce60ca16f04083178adb356",
+      "cache.py": "5a59ae6aac01e78a77e5c580eef9929e44820621a5c96c866b429e519639fffc"
+    }
+  },
+  "convergence_xfoil": {
+    "avant": {
+      "xfoil_convergence_viscous.py": "d183cb30ae52d0f8dca2ec606c88cc7b9451518af73b5365baa72ea856d9e4f9",
+      "parametres.py": "f79bc4d0ba695c4e5d3b14251624c9abaf39ab74b39a37ebef301610adae61df"
+    },
+    "apres": {
+      "etape_03_validation_numerique/b_convergence_xfoil_visqueux.py": "e559f2f4d82a7ecd50fc95a3dd8d2ba018244bf37268c480d651bc03e27e2d2e",
+      "outils_communs/parametres.py": "63b6aa129c1946c7b4aca02494ee1b612a432d09e13e696b60a807ebff424206",
+      "etape_02_approche_theorique_numerique/c_xfoil.py": "dff2cf1f2f98c2f5f7df58bca40b82a99a50507abb41688e92053eb1c5efb9cb",
+      "outils_communs/cache.py": "f17044c2c0f68bed8eef9ea917709c185f1be2f1e0877cac35678174edb43663"
+    },
+    "apres_crlf": {
+      "etape_03_validation_numerique/b_convergence_xfoil_visqueux.py": "217239a4c9702be5ca51eb22f04f981e504ac21743ee4544d68f6aeb68b27dae",
+      "outils_communs/parametres.py": "1b69980dc0d42e5f5a1af2422b18357b96ec62ac959f43e242920669030a10fa",
+      "etape_02_approche_theorique_numerique/c_xfoil.py": "d04498a781bb7941121e15b4dfb292f99e1d7c50b9f5ebb54738d47db5fa2914",
+      "outils_communs/cache.py": "22eb9c6c5da4ebb25cd64068bfd63192f52ad2b211ea3ba007826e0a5a323307"
+    },
+    "avant_crlf": {
+      "xfoil_convergence_viscous.py": "5e072381e5d7e0a2955d63a9295d31abec682e70247493e248f767eaebc7890d",
+      "parametres.py": "c8cf74f7f75513faf01578b1198bfe2ef43c73a460de16297274d377bccaa6d4"
+    }
+  },
+  "convergence_llt": {
+    "avant": {
+      "llt_convergence.py": "97bbf07e50c97465321fe4dd6425e684364459985ef75896ba3ffc94e3715ed7",
+      "ligne_portante.py": "c5350ce58f8c4d4e0bc8192f73b4579ffc3fd1c5c2c4b3aed12a3660d5cb727c",
+      "polaires.py": "9c3ef1430b10b9ec53f3cdbcfd2a0fafba378dbc68cbaa89aa62d9c4a91a70c2",
+      "parametres.py": "f79bc4d0ba695c4e5d3b14251624c9abaf39ab74b39a37ebef301610adae61df"
+    },
+    "apres": {
+      "etape_03_validation_numerique/c_convergence_llt.py": "5dee62313a47d66d30057cc790faffcbced316da37abbb0b71c68cb5b7948950",
+      "etape_01_approche_experimentale/b_correction_3d.py": "52af9b8efc59aca0f246430c8d2f42705c37df7578dbffe3a7145394cdd0b251",
+      "etape_02_approche_theorique_numerique/c_xfoil.py": "dff2cf1f2f98c2f5f7df58bca40b82a99a50507abb41688e92053eb1c5efb9cb",
+      "outils_communs/parametres.py": "63b6aa129c1946c7b4aca02494ee1b612a432d09e13e696b60a807ebff424206",
+      "outils_communs/cache.py": "f17044c2c0f68bed8eef9ea917709c185f1be2f1e0877cac35678174edb43663"
+    },
+    "apres_crlf": {
+      "etape_03_validation_numerique/c_convergence_llt.py": "06d52c2f4bc055228e5d760e6b4ca25f4fb08ea31ca99a8c33355c78546d8ab3",
+      "etape_01_approche_experimentale/b_correction_3d.py": "e962ea0fd18f5f994283617626b5191fc3f9d9c0f42330d55673e28dc446aa61",
+      "etape_02_approche_theorique_numerique/c_xfoil.py": "d04498a781bb7941121e15b4dfb292f99e1d7c50b9f5ebb54738d47db5fa2914",
+      "outils_communs/parametres.py": "1b69980dc0d42e5f5a1af2422b18357b96ec62ac959f43e242920669030a10fa",
+      "outils_communs/cache.py": "22eb9c6c5da4ebb25cd64068bfd63192f52ad2b211ea3ba007826e0a5a323307"
+    },
+    "avant_crlf": {
+      "llt_convergence.py": "f91cb9640870236b6b6fc833e89355ace689cd8b4498cabefc8b6e8d71576e6a",
+      "ligne_portante.py": "16a03a297b4516390ddb370e334e46ace499f7e72c6c2601bee345fa4d1cde10",
+      "polaires.py": "7fbdb381bd718970810cfe9e544443e1fe3ff1a49ce60ca16f04083178adb356",
+      "parametres.py": "c8cf74f7f75513faf01578b1198bfe2ef43c73a460de16297274d377bccaa6d4"
+    }
+  }
+}

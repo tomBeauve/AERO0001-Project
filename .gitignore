@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+resultats/
+graphes/
+graphiques/
+calculs_xfoil/
+/donnees/
+etape_01_approche_experimentale/donnees/*.zip
+etape_01_approche_experimentale/donnees/*.polar
+etape_01_approche_experimentale/donnees/xfoil_*.csv

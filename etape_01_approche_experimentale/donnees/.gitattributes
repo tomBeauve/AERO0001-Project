@@ -1,0 +1,3 @@
+# Conserver exactement les fichiers bruts, même sous Windows.
+*.dat -text
+readme.txt -text
